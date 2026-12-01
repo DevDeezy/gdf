@@ -4,17 +4,13 @@ Static site for GD Freixianda (Grupo Desportivo da Freixianda). Plain HTML, CSS,
 
 The red `#a51b18` is the background of the club crest in `assets/crest.jpg`. The crest stays the G.D.F. mark. There is no shop and no ticketing.
 
+The page is in Portuguese. `script.js` reads `data/groupA.json` and `data/matches.json` and fills the classification, plantel, and fixtures. Player photos are in `assets/squad/` and Group A crests are in `assets/logos/`.
+
 ## What is on the page
 
-The competition record comes from Fundação INATEL:
-
-- League: Liga Futebol INATEL Santarém, season 25/26, Fut11, masculino
-- [Ranking](https://desporto.inatel.pt/pt/tournament/1340815/ranking) — the page shows Group A, where GD Freixianda plays.
-- [Team page](https://desporto.inatel.pt/pt/team/15901796) — four recent results and four upcoming matches
-
-The results list on that team page does not include dates, so the recent results here have scores only. Upcoming matches use the dates published there (6 Dec 2026, 20 Dec 2026, 10 Jan 2027, 17 Jan 2027).
-
-The team page lists Jogadores (0) and no player names. The squad section says the roster is to be confirmed and does not invent a list. The INATEL pages also do not give a founding year, a ground, or a contact.
+- League: Liga Futebol INATEL Santarém, época 25/26, Grupo A
+- Classification, results, and the plantel come from those local JSON files
+- The plantel is grouped as guarda-redes, defesas, médios, and avançados
 
 ## Preview locally
 
@@ -32,20 +28,24 @@ GitHub Pages is set up in `.github/workflows/deploy.yml` (`Deploy Frontend to Gi
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | Page content: fixtures, standings, squad note, history |
+| `index.html` | Page in Portuguese |
 | `styles.css` | Layout and the red and white theme |
-| `script.js` | Mobile menu, current section in the nav, footer year |
+| `script.js` | Menu, and the classification, plantel, and fixtures loaded from `data/` |
+| `data/groupA.json` | Group A table and the plantel |
+| `data/matches.json` | Played results and upcoming fixtures |
+| `assets/squad/` | Player photos |
+| `assets/logos/` | Group A crests |
 | `assets/crest.jpg` | The club crest, used in the header, hero, history, and gallery |
 | `assets/favicon.svg` | Browser icon |
 | `assets/fonts/` | Self-hosted Oswald and Source Sans 3 (SIL Open Font License) |
 
 ## Updating the record
 
-When INATEL publishes a new round, edit `index.html`:
+When the record changes, edit the JSON files. The page reads them when it loads.
 
-- **Fixtures.** The next-match card and the lists under `#fixtures`. The left name is Equipe 1. Use `match-win`, `match-draw`, `match-loss`, or `match-next`.
-- **Standings.** The Group A ladder under `#standings`. GD Freixianda’s row uses `class="is-club"`.
-- **Squad.** Add players under `#squad` only when a real roster is published. Keep the “roster to be confirmed” note until then.
+- **Jogos.** Edit `data/matches.json` (`played` and `upcoming`).
+- **Classificação e plantel.** Edit `data/groupA.json`. Logos are `assets/logos/<logo>` and photos are `assets/squad/<photo>`.
+- **Plantel.** Each player needs `name`, `position` (`Guarda-redes`, `Defesa`, `Medio`, or `Avancado`), `number` (or `null`), and `photo`.
 - **History.** `#history` only states what the INATEL pages publish. Add a founding story when you have one.
 - **Crest.** Replace `assets/crest.jpg` and keep that path, or update every `src="assets/crest.jpg"`.
 - **Colour.** `--red` in `styles.css` is sampled from the crest.

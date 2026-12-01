@@ -1,0 +1,150 @@
+{
+  "played": [
+    {
+      "date": "2026-10-18",
+      "home": "Vilarregense FC",
+      "score": "2-1",
+      "away": "Lobos do Carvalhal",
+      "home_logo": "vilarregense-fc.png",
+      "away_logo": "acdr-lobos-de-carvalhal.png"
+    },
+    {
+      "date": "2026-10-18",
+      "home": "Sabacheira",
+      "score": "1-3",
+      "away": "Seiça",
+      "home_logo": "gdr-sabacheira.png",
+      "away_logo": "gdc-seica.png"
+    },
+    {
+      "date": "2026-10-25",
+      "home": "Seiça",
+      "score": "2-1",
+      "away": "Vilarregense FC",
+      "home_logo": "gdc-seica.png",
+      "away_logo": "vilarregense-fc.png"
+    },
+    {
+      "date": "2026-10-25",
+      "home": "Lobos do Carvalhal",
+      "score": "4-2",
+      "away": "GD Freixianda",
+      "home_logo": "acdr-lobos-de-carvalhal.png",
+      "away_logo": "gd-freixianda.png"
+    },
+    {
+      "date": "2026-11-01",
+      "home": "Vilarregense FC",
+      "score": "3-0",
+      "away": "Sabacheira",
+      "home_logo": "vilarregense-fc.png",
+      "away_logo": "gdr-sabacheira.png"
+    },
+    {
+      "date": "2026-11-01",
+      "home": "GD Freixianda",
+      "score": "2-2",
+      "away": "Seiça",
+      "home_logo": "gd-freixianda.png",
+      "away_logo": "gdc-seica.png"
+    },
+    {
+      "date": "2026-11-15",
+      "home": "Seiça",
+      "score": "3-1",
+      "away": "Lobos do Carvalhal",
+      "home_logo": "gdc-seica.png",
+      "away_logo": "acdr-lobos-de-carvalhal.png"
+    },
+    {
+      "date": "2026-11-15",
+      "home": "Sabacheira",
+      "score": "5-2",
+      "away": "GD Freixianda",
+      "home_logo": "gdr-sabacheira.png",
+      "away_logo": "gd-freixianda.png"
+    },
+    {
+      "date": "2026-11-22",
+      "home": "Lobos do Carvalhal",
+      "score": "2-0",
+      "away": "Sabacheira",
+      "home_logo": "acdr-lobos-de-carvalhal.png",
+      "away_logo": "gdr-sabacheira.png"
+    },
+    {
+      "date": "2026-11-22",
+      "home": "GD Freixianda",
+      "score": "2-3",
+      "away": "Vilarregense FC",
+      "home_logo": "gd-freixianda.png",
+      "away_logo": "vilarregense-fc.png"
+    },
+    {
+      "date": "2026-11-29",
+      "home": "Lobos do Carvalhal",
+      "score": "4-2",
+      "away": "Vilarregense FC",
+      "home_logo": "acdr-lobos-de-carvalhal.png",
+      "away_logo": "vilarregense-fc.png"
+    },
+    {
+      "date": "2026-11-29",
+      "home": "Seiça",
+      "score": "3-1",
+      "away": "Sabacheira",
+      "home_logo": "gdc-seica.png",
+      "away_logo": "gdr-sabacheira.png"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-06",
+      "time": "15:00",
+      "home": "Vilarregense FC",
+      "away": "Seiça",
+      "home_logo": "vilarregense-fc.png",
+      "away_logo": "gdc-seica.png"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "15:00",
+      "home": "GD Freixianda",
+      "away": "Lobos do Carvalhal",
+      "home_logo": "gd-freixianda.png",
+      "away_logo": "acdr-lobos-de-carvalhal.png"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "15:00",
+      "home": "Seiça",
+      "away": "GD Freixianda",
+      "home_logo": "gdc-seica.png",
+      "away_logo": "gd-freixianda.png"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "15:00",
+      "home": "Sabacheira",
+      "away": "Vilarregense FC",
+      "home_logo": "gdr-sabacheira.png",
+      "away_logo": "vilarregense-fc.png"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "15:00",
+      "home": "Lobos do Carvalhal",
+      "away": "Seiça",
+      "home_logo": "acdr-lobos-de-carvalhal.png",
+      "away_logo": "gdc-seica.png"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "15:00",
+      "home": "GD Freixianda",
+      "away": "Sabacheira",
+      "home_logo": "gd-freixianda.png",
+      "away_logo": "gdr-sabacheira.png"
+    }
+  ]
+}
