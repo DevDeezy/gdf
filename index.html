@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Showcase site for the football club G.D.F. Placeholder fixtures, squad, history, and gallery, in the club’s red and white.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#a51b18">
+  <title>G.D.F. — Football club</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/crest.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">
+          <img src="assets/crest.jpg" alt="" width="447" height="447">
+        </span>
+        <span class="brand-name">G.D.F.</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-open">Menu</span>
+        <span class="nav-toggle-close">Close</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="#fixtures">Fixtures</a>
+        <a href="#squad">Squad</a>
+        <a href="#history">History</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="club-name">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Football club</p>
+          <h1 id="club-name">G.D.F.</h1>
+          <p class="lede">Matchday, the squad, and the crest.</p>
+          <p class="hero-note">The results, names, and history on this page are placeholders.</p>
+          <div class="actions">
+            <a class="button button-solid" href="#fixtures">Results and fixtures</a>
+            <a class="button button-ghost" href="#squad">View the squad</a>
+          </div>
+        </div>
+        <img
+          class="hero-crest"
+          src="assets/crest.jpg"
+          width="447"
+          height="447"
+          alt="G.D.F. crest: the letters G, D and F around a football, with five interlocking rings below, on a red field."
+          fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="band" id="fixtures" aria-labelledby="fixtures-heading">
+      <div class="wrap fixture-layout">
+        <header class="section-head">
+          <p class="section-kicker">Matchday</p>
+          <h2 id="fixtures-heading">Results and fixtures</h2>
+          <p class="intro">Sample results and upcoming matches only. Opponents, scores, dates, competitions, and grounds are placeholders.</p>
+        </header>
+
+        <article class="next-card" aria-labelledby="next-heading">
+          <div class="next-copy">
+            <p class="section-kicker" id="next-heading">Next match <span class="badge">Placeholder</span></p>
+            <p class="next-when"><time datetime="2026-12-06T15:00">Sunday 6 Dec 2026 · 15:00</time></p>
+            <p class="next-teams"><span>G.D.F.</span> <span class="vs">vs</span> <span>Harbour Athletic</span></p>
+            <p class="venue">Home · League · placeholder ground</p>
+          </div>
+          <a class="text-link" href="#results">Recent results</a>
+        </article>
+
+        <div class="fixture-columns">
+          <div>
+            <h3 id="results">Recent results</h3>
+            <ol class="match-list">
+              <li>
+                <article class="match match-win">
+                  <div class="match-line">
+                    <span class="team is-us">G.D.F.</span>
+                    <span class="score">2–1</span>
+                    <span class="team">Oakside</span>
+                  </div>
+                  <p class="match-meta">
+                    <time datetime="2026-11-22">Sun 22 Nov 2026</time>
+                    <span>Home</span>
+                    <span>League · placeholder</span>
+                    <span class="outcome">Win</span>
+                  </p>
+                </article>
+              </li>
+              <li>
+                <article class="match match-win">
+                  <div class="match-line">
+                    <span class="team">Brookfield</span>
+                    <span class="score">0–3</span>
+                    <span class="team is-us">G.D.F.</span>
+                  </div>
+                  <p class="match-meta">
+                    <time datetime="2026-11-15">Sun 15 Nov 2026</time>
+                    <span>Away</span>
+                    <span>League · placeholder</span>
+                    <span class="outcome">Win</span>
+                  </p>
+                </article>
+              </li>
+              <li>
+                <article class="match match-draw">
+                  <div class="match-line">
+                    <span class="team is-us">G.D.F.</span>
+                    <span class="score">1–1</span>
+                    <span class="team">Millhouse</span>
+                  </div>
+                  <p class="match-meta">
+                    <time datetime="2026-11-08">Sun 8 Nov 2026</time>
+                    <span>Home</span>
+                    <span>Cup · placeholder</span>
+                    <span class="outcome">Draw</span>
+                  </p>
+                </article>
+              </li>
+              <li>
+                <article class="match match-loss">
+                  <div class="match-line">
+                    <span class="team">Redbridge</span>
+                    <span class="score">2–0</span>
+                    <span class="team is-us">G.D.F.</span>
+                  </div>
+                  <p class="match-meta">
+                    <time datetime="2026-11-01">Sun 1 Nov 2026</time>
+                    <span>Away</span>
+                    <span>League · placeholder</span>
+                    <span class="outcome">Loss</span>
+                  </p>
+                </article>
+              </li>
+            </ol>
+          </div>
+
+          <div>
+            <h3>Upcoming matches</h3>
+            <ol class="match-list">
+              <li>
+                <article class="match match-next">
+                  <div class="match-line">
+                    <span class="team is-us">G.D.F.</span>
+                    <span class="kick">15:00</span>
+                    <span class="team">Harbour Athletic</span>
+                  </div>
+                  <p class="match-meta">
+                    <time datetime="2026-12-06T15:00">Sun 6 Dec 2026</time>
+                    <span>Home</span>
+                    <span>League · placeholder</span>
+                    <span class="outcome">Upcoming</span>
+                  </p>
+                </article>
+              </li>
+              <li>
+                <article class="match match-next">
+                  <div class="match-line">
+                    <span class="team">Westlane</span>
+                    <span class="kick">15:00</span>
+                    <span class="team is-us">G.D.F.</span>
+                  </div>
+                  <p class="match-meta">
+                    <time datetime="2026-12-13T15:00">Sun 13 Dec 2026</time>
+                    <span>Away</span>
+                    <span>League · placeholder</span>
+                    <span class="outcome">Upcoming</span>
+                  </p>
+                </article>
+              </li>
+              <li>
+                <article class="match match-next">
+                  <div class="match-line">
+                    <span class="team is-us">G.D.F.</span>
+                    <span class="kick">14:00</span>
+                    <span class="team">Northend</span>
+                  </div>
+                  <p class="match-meta">
+                    <time datetime="2026-12-20T14:00">Sun 20 Dec 2026</time>
+                    <span>Home</span>
+                    <span>Cup · placeholder</span>
+                    <span class="outcome">Upcoming</span>
+                  </p>
+                </article>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" id="squad" aria-labelledby="squad-heading">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-kicker">The players</p>
+          <h2 id="squad-heading">Squad</h2>
+          <p class="intro">Placeholder squad. These are not real players. Replace the names, shirt numbers, and positions in this section.</p>
+        </header>
+
+        <div class="filters" role="group" aria-label="Filter squad by position">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="goalkeeper" aria-pressed="false">Goalkeepers</button>
+          <button type="button" data-filter="defender" aria-pressed="false">Defenders</button>
+          <button type="button" data-filter="midfielder" aria-pressed="false">Midfielders</button>
+          <button type="button" data-filter="forward" aria-pressed="false">Forwards</button>
+        </div>
+        <p id="squad-status" class="visually-hidden" aria-live="polite">Showing the full squad.</p>
+
+        <div class="position-group" data-position="goalkeeper">
+          <h3>Goalkeepers</h3>
+          <ul class="players">
+            <li>
+              <span class="shirt-no">1</span>
+              <div>
+                <p class="player-name">Elliot Ward</p>
+                <p class="player-role">Goalkeeper</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">12</span>
+              <div>
+                <p class="player-name">Nuno Pires</p>
+                <p class="player-role">Goalkeeper</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="position-group" data-position="defender">
+          <h3>Defenders</h3>
+          <ul class="players">
+            <li>
+              <span class="shirt-no">2</span>
+              <div>
+                <p class="player-name">Callum Reid</p>
+                <p class="player-role">Defender</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">3</span>
+              <div>
+                <p class="player-name">André Costa</p>
+                <p class="player-role">Defender</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">4</span>
+              <div>
+                <p class="player-name">Malik Bennett</p>
+                <p class="player-role">Defender</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">5</span>
+              <div>
+                <p class="player-name">Hugo Neves</p>
+                <p class="player-role">Defender</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">14</span>
+              <div>
+                <p class="player-name">Oscar Lind</p>
+                <p class="player-role">Defender</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="position-group" data-position="midfielder">
+          <h3>Midfielders</h3>
+          <ul class="players">
+            <li>
+              <span class="shirt-no">6</span>
+              <div>
+                <p class="player-name">João Pacheco</p>
+                <p class="player-role">Midfielder</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">8</span>
+              <div>
+                <p class="player-name">Lewis Grant</p>
+                <p class="player-role">Midfielder</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">10</span>
+              <div>
+                <p class="player-name">Rafael Mota</p>
+                <p class="player-role">Midfielder</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">16</span>
+              <div>
+                <p class="player-name">Sam Adeyemi</p>
+                <p class="player-role">Midfielder</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">18</span>
+              <div>
+                <p class="player-name">Tomás Vieira</p>
+                <p class="player-role">Midfielder</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="position-group" data-position="forward">
+          <h3>Forwards</h3>
+          <ul class="players">
+            <li>
+              <span class="shirt-no">7</span>
+              <div>
+                <p class="player-name">Dylan Crowe</p>
+                <p class="player-role">Forward</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">9</span>
+              <div>
+                <p class="player-name">Ivo Martins</p>
+                <p class="player-role">Forward</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">11</span>
+              <div>
+                <p class="player-name">Kai Moreira</p>
+                <p class="player-role">Forward</p>
+              </div>
+            </li>
+            <li>
+              <span class="shirt-no">19</span>
+              <div>
+                <p class="player-name">Ben Harlow</p>
+                <p class="player-role">Forward</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="history" aria-labelledby="history-heading">
+      <div class="wrap history-grid">
+        <aside class="history-mark">
+          <img src="assets/crest.jpg" alt="" width="447" height="447">
+          <p>Placeholder history. Not the club’s record.</p>
+        </aside>
+        <div class="history-copy">
+          <p class="section-kicker">The club</p>
+          <h2 id="history-heading">History</h2>
+          <blockquote>
+            <p>The founding year, the ground, and the honours are not on this page yet.</p>
+          </blockquote>
+          <p>This is placeholder history, not the club’s real story. G.D.F. is a football club, and this page is a showcase: a crest, a squad list, and a matchday. Nothing here is a record of titles, a founding date, or a home ground.</p>
+          <p>The red field and the white of the crest are the colours used on this site. The letters G.D.F., the football, and the rings are part of the mark itself. What they commemorate is not written here, because that account was not supplied.</p>
+          <p>Replace this text with the real history when you have it: when the club began, where it plays, and the people who kept it going.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" id="gallery" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-kicker">Pictures</p>
+          <h2 id="gallery-heading">Gallery</h2>
+          <p class="intro">Drawn on the page: the crest, plus pitch, ball, and shirt graphics. No outside images. Swap these frames for club photos when you have them.</p>
+        </header>
+
+        <div class="gallery">
+          <figure>
+            <div class="frame frame-crest">
+              <img src="assets/crest.jpg" alt="G.D.F. club crest" width="447" height="447">
+            </div>
+            <figcaption>Club crest</figcaption>
+          </figure>
+
+          <figure>
+            <div class="frame frame-pitch" aria-hidden="true">
+              <svg viewBox="0 0 300 190">
+                <rect x="8" y="8" width="284" height="174" rx="2" fill="#ffffff" stroke="#a51b18" stroke-width="3"/>
+                <line x1="150" y1="8" x2="150" y2="182" stroke="#a51b18" stroke-width="3"/>
+                <circle cx="150" cy="95" r="30" fill="none" stroke="#a51b18" stroke-width="3"/>
+                <circle cx="150" cy="95" r="3.5" fill="#a51b18"/>
+                <rect x="8" y="50" width="44" height="90" fill="none" stroke="#a51b18" stroke-width="3"/>
+                <rect x="248" y="50" width="44" height="90" fill="none" stroke="#a51b18" stroke-width="3"/>
+                <rect x="8" y="72" width="18" height="46" fill="none" stroke="#a51b18" stroke-width="3"/>
+                <rect x="274" y="72" width="18" height="46" fill="none" stroke="#a51b18" stroke-width="3"/>
+              </svg>
+            </div>
+            <figcaption>Pitch diagram · placeholder</figcaption>
+          </figure>
+
+          <figure>
+            <div class="frame frame-ball" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <defs>
+                  <clipPath id="gdf-ball">
+                    <circle cx="60" cy="60" r="52"/>
+                  </clipPath>
+                </defs>
+                <g clip-path="url(#gdf-ball)">
+                  <rect width="120" height="120" fill="#f7f4f2"/>
+                  <polygon points="60.0,46.0 73.3,55.7 68.2,71.3 51.8,71.3 46.7,55.7" fill="#1c1212"/>
+                  <polygon points="60.0,11.0 72.4,20.0 67.6,34.5 52.4,34.5 47.6,20.0" fill="#1c1212"/>
+                  <polygon points="106.6,44.9 101.9,59.4 86.6,59.4 81.9,44.9 94.2,35.9" fill="#1c1212"/>
+                  <polygon points="88.8,99.6 73.5,99.6 68.8,85.1 81.2,76.1 93.5,85.1" fill="#1c1212"/>
+                  <polygon points="31.2,99.6 26.5,85.1 38.8,76.1 51.2,85.1 46.5,99.6" fill="#1c1212"/>
+                  <polygon points="13.4,44.9 25.8,35.9 38.1,44.9 33.4,59.4 18.1,59.4" fill="#1c1212"/>
+                </g>
+                <circle cx="60" cy="60" r="52" fill="none" stroke="#1c1212" stroke-width="3"/>
+              </svg>
+            </div>
+            <figcaption>Football · placeholder</figcaption>
+          </figure>
+
+          <figure>
+            <div class="frame frame-shirt" aria-hidden="true">
+              <svg viewBox="0 0 200 210">
+                <path fill="#a51b18" d="M74 42c6 16 46 16 52 0l28-18 28 26-24 28-16-12v128H58V66L42 78 18 50l28-26 28 18z"/>
+                <path fill="#ffffff" d="M92 58h16v136H92z"/>
+                <path fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" d="M78 44c10 16 34 16 44 0"/>
+              </svg>
+            </div>
+            <figcaption>Home shirt · placeholder</figcaption>
+          </figure>
+
+          <figure>
+            <div class="frame frame-shirt" aria-hidden="true">
+              <svg viewBox="0 0 200 210">
+                <path fill="#ffffff" stroke="#a51b18" stroke-width="4" stroke-linejoin="round" d="M74 42c6 16 46 16 52 0l28-18 28 26-24 28-16-12v128H58V66L42 78 18 50l28-26 28 18z"/>
+                <path fill="#a51b18" d="M74 42l-28-18-28 26 24 28 16-12c2-8 6-16 16-22z"/>
+                <path fill="#a51b18" d="M126 42l28-18 28 26-24 28-16-12c-2-8-6-16-16-22z"/>
+                <path fill="#a51b18" d="M58 168h84v24H58z"/>
+                <path fill="none" stroke="#a51b18" stroke-width="4" stroke-linecap="round" d="M78 44c10 16 34 16 44 0"/>
+              </svg>
+            </div>
+            <figcaption>Away shirt · placeholder</figcaption>
+          </figure>
+
+          <figure>
+            <div class="frame frame-score" aria-hidden="true">
+              <p class="score-kicker">Placeholder</p>
+              <p class="score-line">G.D.F.</p>
+              <p class="score-line"><strong>2–1</strong></p>
+              <p class="score-line">Oakside</p>
+            </div>
+            <figcaption>Scoreboard graphic · placeholder</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <span class="brand-mark">
+          <img src="assets/crest.jpg" alt="" width="447" height="447">
+        </span>
+        <div>
+          <p class="footer-name">G.D.F.</p>
+          <p class="footer-role">Football club</p>
+        </div>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#fixtures">Fixtures</a></li>
+          <li><a href="#squad">Squad</a></li>
+          <li><a href="#history">History</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </nav>
+      <div class="footer-note">
+        <p>Ground and contact details are placeholders. Add them here when you have them.</p>
+        <p class="copyright">© <span id="year">2026</span> G.D.F.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
