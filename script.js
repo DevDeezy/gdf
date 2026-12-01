@@ -204,6 +204,11 @@
       if (a.date === b.date) return 0;
       return a.date < b.date ? 1 : -1;
     });
+    if (!ordered.length) {
+      root.innerHTML = '<p class="intro">Sem jogos desta equipa.</p>';
+      root.setAttribute("aria-busy", "false");
+      return;
+    }
     root.innerHTML = ordered.map(function (match) {
       var ours = isClubSide(match.home, match.home_logo) || isClubSide(match.away, match.away_logo);
       var score = String(match.score).replace("-", "–");
@@ -220,10 +225,14 @@
     root.setAttribute("aria-busy", "false");
   }
 
-  function renderUpcoming(matches) {
+  function renderUpcoming(matches, updateNext) {
     var root = document.getElementById("upcoming-list");
     var next = document.getElementById("next-match");
     if (root) {
+      if (!matches.length) {
+        root.innerHTML = '<p class="intro">Sem jogos desta equipa.</p>';
+        root.setAttribute("aria-busy", "false");
+      } else {
       root.innerHTML = matches.map(function (match) {
         var ours = isClubSide(match.home, match.home_logo) || isClubSide(match.away, match.away_logo);
         return '' +
@@ -238,8 +247,9 @@
           '</article>';
       }).join("");
       root.setAttribute("aria-busy", "false");
+      }
     }
-    if (!next) return;
+    if (updateNext === false || !next) return;
     var clubMatch = matches.filter(function (match) {
       return isClubSide(match.home, match.home_logo) || isClubSide(match.away, match.away_logo);
     })[0];
@@ -271,13 +281,41 @@
     });
   }
 
+  var teamAliases = {
+    "GD Freixianda": ["GD Freixianda"],
+    "GDC Seica": ["GDC Seica", "Seiça"],
+    "ACDR Lobos de Carvalhal": ["ACDR Lobos de Carvalhal", "Lobos do Carvalhal"],
+    "Vilarregense FC": ["Vilarregense FC"],
+    "GDR Sabacheira": ["GDR Sabacheira", "Sabacheira"]
+  };
+
+  function matchInvolves(match, team) {
+    if (team === "all") return true;
+    var names = teamAliases[team] || [team];
+    return names.indexOf(match.home) !== -1 || names.indexOf(match.away) !== -1;
+  }
+
   try {
     var group = JSON.parse(document.getElementById("group-data").textContent);
     var matches = JSON.parse(document.getElementById("matches-data").textContent);
+    var playedAll = matches.played || [];
+    var upcomingAll = matches.upcoming || [];
     renderStandings(group.standings || []);
     renderSquad(group.players || []);
-    renderPlayed(matches.played || []);
-    renderUpcoming(matches.upcoming || []);
+    renderPlayed(playedAll);
+    renderUpcoming(upcomingAll);
+
+    var teamButtons = document.querySelectorAll(".filters [data-team]");
+    teamButtons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        var team = button.getAttribute("data-team");
+        teamButtons.forEach(function (other) {
+          other.setAttribute("aria-pressed", other === button ? "true" : "false");
+        });
+        renderPlayed(playedAll.filter(function (match) { return matchInvolves(match, team); }));
+        renderUpcoming(upcomingAll.filter(function (match) { return matchInvolves(match, team); }), false);
+      });
+    });
   } catch (e) {
     fail("Não foi possível carregar os dados do Grupo A.");
   }
