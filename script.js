@@ -116,7 +116,7 @@
     if (note && club) {
       var ptsWord = Number(club.Pts) === 1 ? "ponto" : "pontos";
       var gamesWord = Number(club.P) === 1 ? "jogo" : "jogos";
-      note.textContent = "Época 25/26. O GD Freixianda está no " + club.pos + ".º lugar do Grupo A, com " + club.Pts + " " + ptsWord + " em " + club.P + " " + gamesWord + ".";
+      note.textContent = "Época 26/27. O GD Freixianda está no " + club.pos + ".º lugar do Grupo A, com " + club.Pts + " " + ptsWord + " em " + club.P + " " + gamesWord + ".";
     }
     var body = rows.map(function (row) {
       var gd = formatGd(row.GD);

@@ -8,7 +8,7 @@ The page is in Portuguese. `script.js` reads `data/groupA.json` and `data/matche
 
 ## What is on the page
 
-- League: Liga Futebol INATEL Santarém, época 25/26, Grupo A
+- League: Liga Futebol INATEL Santarém, época 26/27, Grupo A
 - Classification, results, and the plantel come from those local JSON files
 - The plantel is grouped as guarda-redes, defesas, médios, and avançados
 
