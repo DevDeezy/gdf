@@ -271,23 +271,14 @@
     });
   }
 
-  Promise.all([
-    fetch("data/groupA.json").then(function (response) {
-      if (!response.ok) throw new Error("groupA");
-      return response.json();
-    }),
-    fetch("data/matches.json").then(function (response) {
-      if (!response.ok) throw new Error("matches");
-      return response.json();
-    })
-  ]).then(function (payload) {
-    var group = payload[0];
-    var matches = payload[1];
+  try {
+    var group = JSON.parse(document.getElementById("group-data").textContent);
+    var matches = JSON.parse(document.getElementById("matches-data").textContent);
     renderStandings(group.standings || []);
     renderSquad(group.players || []);
     renderPlayed(matches.played || []);
     renderUpcoming(matches.upcoming || []);
-  }).catch(function () {
+  } catch (e) {
     fail("Não foi possível carregar os dados do Grupo A.");
-  });
+  }
 })();
