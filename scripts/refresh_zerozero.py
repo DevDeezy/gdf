@@ -4,6 +4,7 @@
 The page reads JSON inlined in index.html, so both the data files and those
 script blocks are rewritten. The plantel in groupA.json is left as it is.
 Exit 1, without writing, when zerozero is blocked or the page shape changed.
+A push of this file also starts one run so the fetch result is recorded.
 """
 
 import gzip
