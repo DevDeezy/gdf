@@ -9,7 +9,7 @@ The red `#a51b18` is the background of the club crest in `assets/crest.jpg`. The
 The competition record comes from Fundação INATEL:
 
 - League: Liga Futebol INATEL Santarém, season 25/26, Fut11, masculino
-- [Ranking](https://desporto.inatel.pt/pt/tournament/1340815/ranking) — groups A to H. GD Freixianda is in Group A.
+- [Ranking](https://desporto.inatel.pt/pt/tournament/1340815/ranking) — the page shows Group A, where GD Freixianda plays.
 - [Team page](https://desporto.inatel.pt/pt/team/15901796) — four recent results and four upcoming matches
 
 The results list on that team page does not include dates, so the recent results here have scores only. Upcoming matches use the dates published there (6 Dec 2026, 20 Dec 2026, 10 Jan 2027, 17 Jan 2027).
@@ -44,7 +44,7 @@ GitHub Pages is set up in `.github/workflows/deploy.yml` (`Deploy Frontend to Gi
 When INATEL publishes a new round, edit `index.html`:
 
 - **Fixtures.** The next-match card and the lists under `#fixtures`. The left name is Equipe 1. Use `match-win`, `match-draw`, `match-loss`, or `match-next`.
-- **Standings.** The group tables under `#standings`. GD Freixianda’s row uses `class="is-club"`.
+- **Standings.** The Group A ladder under `#standings`. GD Freixianda’s row uses `class="is-club"`.
 - **Squad.** Add players under `#squad` only when a real roster is published. Keep the “roster to be confirmed” note until then.
 - **History.** `#history` only states what the INATEL pages publish. Add a founding story when you have one.
 - **Crest.** Replace `assets/crest.jpg` and keep that path, or update every `src="assets/crest.jpg"`.
